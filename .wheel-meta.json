@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1123,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-102",
+  "project": "retaining-walls-ipswich-local-options-compared-cccd6ab07edac4eb",
+  "parent_t1_ref": "ipswichretainingwalls-150",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining walls ipswich local options compared",
+  "intended_url": "https://sitesau.github.io/ipswichretainingwalls-102/",
+  "tier": "T2",
+  "writeback_nonce": "37bb3668550a8b87",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/retaining-walls-ipswich-617f5f47044071369c6fa38bb128c3f6ec758b2/",
+      "anchor": "Retaining Walls Ipswich: Scope and Quote Checks",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
